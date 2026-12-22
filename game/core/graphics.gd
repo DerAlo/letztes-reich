@@ -302,6 +302,20 @@ func _build_options() -> void:
 	_opt("gamma", "Gamma", S5, "float", 1.0,
 		"Hebt (größer 1) oder senkt (kleiner 1) die Mitteltöne, ohne Schwarz und Weiß zu verändern. Hilfreich bei dunklen Nachtleveln.",
 		{"min": 0.6, "max": 1.6, "step": 0.05})
+	if OS.has_feature("web"):
+		# Compatibility-Renderer (WebGL 2): kein FSR 2/TAA, dafuer andere Standardwerte
+		_by_key["upscale_mode"]["default"] = "bilinear"
+		_by_key["screen_aa"]["default"] = "aus"
+		_by_key["msaa"]["default"] = "2x"
+
+
+## Ohne SDFGI/SSIL fehlt im Browser das indirekte Licht: Schattenseiten waeren fast schwarz.
+const WEB_AMBIENT := 2.2
+const WEB_EXPOSURE := 1.2
+
+func _apply_web_light(env: Environment) -> void:
+	_ov(env, &"ambient_light_energy", float(_orig(env, &"ambient_light_energy")) * WEB_AMBIENT, false)
+	_ov(env, &"tonemap_exposure", float(_orig(env, &"tonemap_exposure")) * WEB_EXPOSURE, false)
 
 
 func _v(name: String) -> Variant:
@@ -748,6 +762,8 @@ func _apply_env(env: Environment, is_world: bool = false) -> void:
 		_ov(env, &"ssr_max_steps", 0, true)
 	_ov(env, &"sdfgi_enabled", false, _vs("sdfgi") != "aus")
 	_ov(env, &"glow_enabled", false, _vs("glow") != "aus")
+	if is_world and (OS.has_feature("web") or Game.arg("web-look", false)) and env.tonemap_mode != Environment.TONE_MAPPER_LINEAR:
+		_apply_web_light(env)
 
 	# Volumetrischer Nebel aus -> Ersatz durch Distanznebel (Atmosphaere bleibt)
 	var vf_off := _vs("vol_fog") == "aus"

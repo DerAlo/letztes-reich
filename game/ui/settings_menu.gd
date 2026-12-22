@@ -420,6 +420,8 @@ func handle_back() -> bool:
 func _build_game() -> void:
 	# Welle 4: Schwierigkeitsgrad (game/progress/difficulty.gd liest "game/difficulty", wirkt sofort)
 	_section("Kampagne")
+	_add_row({"key": "game/objective_marker", "label": "Wegmarke", "type": "bool", "default": true,
+		"tooltip": "Dezente Raute mit Entfernung zum nächsten Abschnitt der Mission."})
 	_add_row({"key": "game/difficulty", "label": "Schwierigkeitsgrad", "type": "enum", "values": ["recruit", "soldier", "veteran"],
 		"labels": ["Rekrut", "Soldat", "Veteran"], "default": "soldier",
 		"tooltip": "Rekrut: Gegner zielen und reagieren langsamer, weniger Schaden, schnellere Heilung. Soldat: ausgewogen (Standard). Veteran: Gegner treffen härter, zielen besser und reagieren schneller, Heilung setzt später ein."})

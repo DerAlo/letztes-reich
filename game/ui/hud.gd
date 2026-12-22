@@ -13,6 +13,10 @@ extends CanvasLayer
 @export var damage_indicator_time: float = 1.6
 @export var vignette_decay: float = 1.4
 
+const WaypointMarker = preload("res://game/ui/waypoint_marker.gd")
+const STREAK_WINDOW := 4.0
+const STREAK_NAMES: Array[String] = ["", "", "DOPPELABSCHUSS", "DREIFACH", "SERIE"]
+
 ## ADS: Rand leicht abdunkeln und unscharf (Fokus auf die Optik)
 const ADS_SHADER: String = """
 shader_type canvas_item;
@@ -83,6 +87,9 @@ func _ready() -> void:
 		player = get_tree().get_first_node_in_group("player") as Player
 	Events.checkpoint_reached.connect(func(_id: String) -> void: toast("CHECKPOINT"))
 	_init_options()
+	var marker: Control = WaypointMarker.new()
+	marker.set("player", player)
+	_root.add_child(marker)
 
 # ---------------------------------------------------------------- Optionen (Settings, Runde 6)
 # Fadenkreuz-Stil: 0 Standard, 1 Punkt, 2 Kreuz ohne Punkt, 3 Kreis, 4 Aus. Farbe: 0 = line_color (Standard).
@@ -224,7 +231,35 @@ func _build() -> void:
 
 # ---------------------------------------------------------------- Öffentliche API
 
+## Abschussmeldung unter dem Fadenkreuz (mit Serie und Kopfschuss-Zusatz)
+var _streak: int = 0
+var _streak_t: float = 0.0
+var _kill_text: String = ""
+var _kill_text_t: float = 0.0
+
+## Nur eigene Treffer (player.gd ruft show_hitmarker), nicht die Abschuesse von Verbuendeten.
+func _register_kill(head: bool) -> void:
+	_streak = _streak + 1 if _streak_t > 0.0 else 1
+	_streak_t = STREAK_WINDOW
+	_kill_text = "KOPFSCHUSS" if head else "AUSGESCHALTET"
+	if _streak >= 2:
+		var title: String = STREAK_NAMES[mini(_streak, STREAK_NAMES.size() - 1)]
+		_kill_text = "%s ×%d%s" % [title, _streak, "  ·  KOPFSCHUSS" if head else ""]
+	_kill_text_t = 1.4
+
+func _draw_kill_text(c: Vector2) -> void:
+	if _kill_text_t <= 0.0 or not _hitmarkers:
+		return
+	var font := ThemeDB.fallback_font
+	var al := minf(1.0, _kill_text_t * 2.0)
+	var w := font.get_string_size(_kill_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x
+	var at := c + Vector2(-w * 0.5, 168.0)
+	_overlay.draw_string_outline(font, at, _kill_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, 5, Color(0, 0, 0, al * 0.65))
+	_overlay.draw_string(font, at, _kill_text, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(1.0, 0.86, 0.55, al))
+
 func show_hitmarker(kill: bool, headshot: bool = false) -> void:
+	if kill:
+		_register_kill(headshot)
 	if not _hitmarkers:
 		return
 	_hit_kill = kill
@@ -266,6 +301,8 @@ func _process(delta: float) -> void:
 	_info = player.get_hud_info()
 	_flash = maxf(0.0, _flash - vignette_decay * delta)
 	_hit_t = maxf(0.0, _hit_t - delta)
+	_streak_t = maxf(0.0, _streak_t - delta)
+	_kill_text_t = maxf(0.0, _kill_text_t - delta)
 	for i in range(_indicators.size() - 1, -1, -1):
 		_indicators[i]["t"] = float(_indicators[i]["t"]) - delta
 		if float(_indicators[i]["t"]) <= 0.0:
@@ -366,6 +403,7 @@ func _on_draw() -> void:
 		_draw_crosshair(c, size)
 		_draw_hitmarker(c)
 		_draw_reload_bar(c)
+		_draw_kill_text(c)
 	_draw_indicators(c, size)
 	_draw_health(size)
 

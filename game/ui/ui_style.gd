@@ -26,6 +26,12 @@ static func font(weight: int = 500, mono: bool = false) -> Font:
 	var key := "%d_%s" % [weight, mono]
 	if _fonts.has(key):
 		return _fonts[key]
+	if OS.has_feature("web"):   # im Browser gibt es keine Systemschriften
+		var v := FontVariation.new()
+		v.base_font = ThemeDB.fallback_font
+		v.variation_embolden = clampf((weight - 500) / 400.0, 0.0, 0.6)
+		_fonts[key] = v
+		return v
 	var f := SystemFont.new()
 	if mono:
 		f.font_names = PackedStringArray(["Consolas", "Lucida Console", "Courier New", "monospace"])

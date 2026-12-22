@@ -86,6 +86,9 @@ static func ensure_actions() -> void:
 	for action in EXTRA_KEYS:
 		if not InputMap.has_action(action):
 			InputMap.add_action(action)
+			# Browser: Strg+W schliesst den Tab - Halte-Ducken dort ohne Standardtaste
+			if action == "crouch_hold" and OS.has_feature("web"):
+				continue
 			var ev := InputEventKey.new()
 			ev.physical_keycode = EXTRA_KEYS[action]
 			InputMap.action_add_event(action, ev)

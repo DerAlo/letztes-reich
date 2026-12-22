@@ -12,7 +12,18 @@ func _enter_tree() -> void:
 ## Ohne gespeicherte Werte (Bots/Tools laden nie) aendert sich nichts.
 const AUDIO_PREFS_PATH := "res://game/ui/audio_prefs.gd"
 
+## Symbole (Pfeile, Punkte, Dreiecke) fehlen der eingebauten Schrift; am Desktop liefert sie das System.
+func _setup_web_font() -> void:
+	var symbols := load("res://assets/ui/fonts/DejaVuSans.ttf") as Font
+	var base := ThemeDB.fallback_font
+	if symbols != null and base != null:
+		var list := base.fallbacks
+		list.append(symbols)
+		base.fallbacks = list
+
 func _ready() -> void:
+	if OS.has_feature("web"):
+		_setup_web_font()
 	_apply_user_config.call_deferred()
 	_start_max_time_watchdog()
 

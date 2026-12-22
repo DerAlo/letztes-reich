@@ -222,6 +222,9 @@ func _build() -> void:
 	var order: Array = []
 	for id in ["continue", "new", "missions", "episodes", "settings", "credits", "quit"]:
 		order.append(_buttons[id])
+	if OS.has_feature("web"):   # im Browser gibt es nichts zu beenden
+		(_buttons["quit"] as Button).visible = false
+		order.erase(_buttons["quit"])
 	first = order[0]
 	prev = order.back()
 	first.focus_neighbor_top = first.get_path_to(prev)
@@ -914,9 +917,10 @@ func _back() -> void:
 			_show_page("main", _last_main_focus)
 		"main":
 			# Esc auf der Hauptseite: Fokus auf "Beenden" (kein Sofort-Beenden)
-			if not (_buttons["quit"] as Button).has_focus():
+			var q := _buttons["quit"] as Button
+			if q.visible and not q.has_focus():
 				_sfx("back")
-				(_buttons["quit"] as Button).grab_focus()
+				q.grab_focus()
 
 
 ## Abblenden (Bild + Musik), dann main.<method> aufrufen; main entfernt das Menue und laedt wie gewohnt.

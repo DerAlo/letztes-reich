@@ -288,3 +288,9 @@ Suche nach freien Modellen (CC0/CC-BY/CC-BY-SA, Download ohne Login): BlendSwap 
 | Datei | Quelle / Bearbeitung | Lizenz |
 |---|---|---|
 | `assets/characters/fp_arms/fp_arms.scn`, `tex/arms_albedo.jpg`, `arms_normal.jpg`, `arms_rough.jpg` | Arme (Ärmel + Handschuhe) samt Rig aus "FPS AK-74m animations" von **Cransh (ccransh)**, https://sketchfab.com/3d-models/fps-ak-74m-animations-94be8385c402474cacd39bc096c6ca14 (Autor: https://sketchfab.com/ccransh). Bearbeitung: nur die Arme (Waffe entfernt), Pose aus Bild 0 von "AK_Idle" eingefroren, in den Kameraraum umgerechnet und skaliert (`game/weapons/tools/bake_fp_arms.gd`), Texturen auf 2048 px (JPG), Roughness aus dem G-Kanal; zur Laufzeit per IK an Griff/Handschutz gestellt (`game/weapons/fp_arms.gd`), Schultern versetzt, Ober-/Unterarm gestreckt | CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/) |
+
+## Schrift (Browser-Version)
+
+| Datei | Quelle | Lizenz |
+|---|---|---|
+| `assets/ui/fonts/DejaVuSans.ttf` | https://dejavu-fonts.github.io | Bitstream-Vera-Lizenz (frei) |

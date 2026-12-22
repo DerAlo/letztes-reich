@@ -56,9 +56,21 @@ var _cp_at: float = -1.0
 var _deaths: int = 0
 
 
+## Browser: Esc (oder Alt+Tab) loest die Maussperre, ohne dass das Spiel die Taste sicher bekommt.
+var _had_capture: bool = false
+
+func _watch_pointer_lock() -> void:
+	var captured := Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
+	if _had_capture and not captured and not is_open and not _busy and not get_tree().paused and _can_open():
+		open()
+	_had_capture = captured and not get_tree().paused
+
+
 func _process(delta: float) -> void:
 	if _main == null:
 		return
+	if OS.has_feature("web"):
+		_watch_pointer_lock()
 	var lv = _main.get("_level")
 	if lv != _track_level:
 		_track_level = lv
@@ -181,6 +193,8 @@ func _build() -> void:
 	if _main == null or not _main.has_method("return_to_main_menu") or not _main.has_method("_menu_allowed") \
 			or not bool(_main.call("_menu_allowed")):
 		items = items.filter(func(it: Array) -> bool: return it[0] != "mainmenu")
+	if OS.has_feature("web"):
+		items = items.filter(func(it: Array) -> bool: return it[0] != "quit")
 	for i in items.size():
 		var it: Array = items[i]
 		if it[0] == "mainmenu" or (it[0] == "quit" and not _buttons.has("mainmenu")):

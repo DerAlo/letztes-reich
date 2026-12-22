@@ -37,6 +37,16 @@ Singleplayer-Korridorshooter in Godot 4.7. Fiktive Geschichte, Europa 2030 – 1
 | ![Wärmebild](docs/screenshots/v03_gunship_waermebild_25mm.jpg) | ![Fliegerhorst](docs/screenshots/v03_gunship_uebersicht_flugplatz.jpg) |
 | **Wächter** – Feuerunterstützung aus dem Gunship, Wärmebild der 25 mm | **Fliegerhorst Lindenau** – drei Geschütze, Täuschkörper gegen Raketen |
 
+## ▶ Im Browser spielen
+
+```bash
+python3 tools/build_web.py --serve      # baut nach build/web und startet http://localhost:8060
+```
+
+Braucht Godot 4.7.2 samt Exportvorlagen (Editor → Exportvorlagen verwalten) und Python 3. Mit `--godot <pfad>` lässt sich die Godot-Datei angeben, `--serve-only` liefert einen fertigen Build nur aus. Einmal rund 330 MB Download; `?level=test_range` springt direkt in eine Mission.
+
+Unterschiede zur Desktop-Version: WebGL 2 statt Vulkan (kein SDFGI, SSAO, volumetrischer Nebel, FSR), Texturen auf 512/1024 px verkleinert, Strg zum Ducken ist nicht belegt (Strg+W würde den Tab schließen).
+
 ## ▶ Spielen
 
 1. **[Neueste Version herunterladen](https://github.com/DerAlo/letztes-reich/releases/latest)** – `LetztesReich-v0.6-win64.zip`

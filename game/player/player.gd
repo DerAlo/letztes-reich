@@ -458,6 +458,8 @@ func _ensure_actions() -> void:
 	for a in defs:
 		if not InputMap.has_action(a):
 			InputMap.add_action(a)
+			if a == "crouch_hold" and OS.has_feature("web"):
+				continue
 			var ev := InputEventKey.new()
 			ev.physical_keycode = defs[a]
 			InputMap.action_add_event(a, ev)
