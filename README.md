@@ -39,11 +39,15 @@ Singleplayer-Korridorshooter in Godot 4.7. Fiktive Geschichte, Europa 2030 – 1
 
 ## ▶ Im Browser spielen
 
+**https://deralo.github.io/letztes-reich/** – am PC mit Maus und Tastatur, erster Start lädt rund 355 MB.
+
+Selbst bauen und veröffentlichen (`tools/deploy_pages.sh` schreibt den Branch `gh-pages`):
+
 ```bash
 python3 tools/build_web.py --serve      # baut nach build/web und startet http://localhost:8060
 ```
 
-Braucht Godot 4.7.2 samt Exportvorlagen (Editor → Exportvorlagen verwalten) und Python 3. Mit `--godot <pfad>` lässt sich die Godot-Datei angeben, `--serve-only` liefert einen fertigen Build nur aus. Einmal rund 330 MB Download; `?level=test_range` springt direkt in eine Mission.
+Braucht Godot 4.7.2 samt Exportvorlagen (Editor → Exportvorlagen verwalten) und Python 3. Mit `--godot <pfad>` lässt sich die Godot-Datei angeben, `--serve-only` liefert einen fertigen Build nur aus. Einmal rund 355 MB Download; `?level=test_range` springt direkt in eine Mission.
 
 Unterschiede zur Desktop-Version: WebGL 2 statt Vulkan (kein SDFGI, SSAO, volumetrischer Nebel, FSR), Texturen auf 512/1024 px verkleinert, Strg zum Ducken ist nicht belegt (Strg+W würde den Tab schließen).
 
