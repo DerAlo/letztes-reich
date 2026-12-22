@@ -310,12 +310,16 @@ func _build_options() -> void:
 
 
 ## Ohne SDFGI/SSIL fehlt im Browser das indirekte Licht: Schattenseiten waeren fast schwarz.
-const WEB_AMBIENT := 2.2
-const WEB_EXPOSURE := 1.2
+const WEB_AMBIENT := 1.8
+const WEB_EXPOSURE := 1.1
 
 func _apply_web_light(env: Environment) -> void:
 	_ov(env, &"ambient_light_energy", float(_orig(env, &"ambient_light_energy")) * WEB_AMBIENT, false)
 	_ov(env, &"tonemap_exposure", float(_orig(env, &"tonemap_exposure")) * WEB_EXPOSURE, false)
+	# Reines Himmelslicht laesst Schattenseiten absaufen: zur Haelfte mit einem neutralen Fuelllicht mischen
+	if env.ambient_light_source == Environment.AMBIENT_SOURCE_SKY:
+		_ov(env, &"ambient_light_sky_contribution", 0.5, false)
+		_ov(env, &"ambient_light_color", Color(0.42, 0.47, 0.58), false)
 
 
 func _v(name: String) -> Variant:

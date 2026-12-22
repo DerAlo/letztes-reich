@@ -22,8 +22,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "build" / "web_src"
 OUT = ROOT / "build" / "web"
-# Nah am Auge (Waffe, Arme, Gegner): volle(re) Aufloesung
-HERO = ("assets/weapons/", "assets/characters/soldier", "assets/models/weapons/")
+# Nah am Auge oder grossflaechig (Waffe, Figuren, Boden, Waende): hoehere Aufloesung
+HERO = ("assets/weapons/", "assets/characters/", "assets/models/weapons/", "assets/textures/")
+SURFACE = re.compile(r"assets/environment/(\w+/)?textures/")
 SKIP = {".git", "build", "dist", "captures", "telemetry", "docs"}
 PART_BYTES = 48 * 1024 * 1024  # unkomprimiert je Teil
 
@@ -55,7 +56,7 @@ def limit_textures(normal, hero):
         if 'importer="texture"' not in text:
             continue
         rel = imp.relative_to(SRC).as_posix()
-        limit = hero if rel.startswith(HERO) else normal
+        limit = hero if rel.startswith(HERO) or SURFACE.match(rel) else normal
         new = re.sub(r"process/size_limit=\d+", f"process/size_limit={limit}", text)
         if new != text:
             imp.write_text(new, encoding="utf-8")

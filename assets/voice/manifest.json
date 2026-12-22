@@ -653,6 +653,16 @@
   "text": "Bewegung in der Rinne westlich von euch. Graue Mäntel – Falks Garde-Jäger. Die wollen zur Bergstation, vor euch.",
   "wer": 0.056
  },
+ "2f18288db60b": {
+  "asr": "Dann trinke ich ihn allein. Auf deine Rechnung.",
+  "cast": "f7dad8c0",
+  "character": "lena",
+  "seconds": 2.92,
+  "slot": 4.1850000000000005,
+  "speaker": "Lena Aksoy",
+  "text": "Dann trinke ich ihn allein. Auf deine Rechnung.",
+  "wer": 0.0
+ },
  "2f2ca8c7a95f": {
   "asr": "Weber ist getroffen. Das war's, Abbruch.",
   "cast": "37e936d9",
@@ -739,6 +749,16 @@
   "slot": 6.4399999999999995,
   "speaker": "Lena Aksoy",
   "text": "Feuer einstellen, Kerner. An der Gangway stehen Matrosen, und Weber brauchen wir lebend.",
+  "wer": 0.0
+ },
+ "3666cd5dd2ee": {
+  "asr": "evakuiert. So steht es in meiner Lage.",
+  "cast": "55a3695c",
+  "character": "weber",
+  "seconds": 3.34,
+  "slot": 3.69,
+  "speaker": "Hptm. Weber",
+  "text": "Evakuiert. So steht es in meiner Lage.",
   "wer": 0.0
  },
  "36c8c35e1518": {
@@ -927,6 +947,16 @@
   "text": "Er ist an der Gangway. Ich hab keinen Schuss, ohne ihn umzubringen.",
   "wer": 0.083
  },
+ "4736c1cfa8c5": {
+  "asr": "Da brennt noch Licht in einem Keller. Hier wohnen Leute.",
+  "cast": "cf45251b",
+  "character": "kerner",
+  "seconds": 3.69,
+  "slot": 4.68,
+  "speaker": "Kerner",
+  "text": "Da brennt noch Licht in einem Keller. Hier wohnen Leute.",
+  "wer": 0.0
+ },
  "480735f93f68": {
   "asr": "Lena und ich sind noch hier und wir sind nicht die einzigen.",
   "cast": "cf45251b",
@@ -993,6 +1023,16 @@
   "slot": 3.0,
   "speaker": "Konrad Voss",
   "text": "Wir machen den Rest. Kerner, Augen nach oben!",
+  "wer": 0.0
+ },
+ "4dfa7282a04f": {
+  "asr": "»Woher weiß er das? Unsere Drohne ist seit Mitternacht am Boden.«",
+  "cast": "f7dad8c0",
+  "character": "lena",
+  "seconds": 3.68,
+  "slot": 5.0649999999999995,
+  "speaker": "Lena Aksoy",
+  "text": "Woher weiß er das? Unsere Drohne ist seit Mitternacht am Boden.",
   "wer": 0.0
  },
  "4e9bdbe4bf61": {
@@ -1163,6 +1203,16 @@
   "text": "Abbruch! Lena, zurück in die letzte Deckung. Wir setzen neu an.",
   "wer": 0.0
  },
+ "5e7626eab8df": {
+  "asr": "Was ist mit den Zivilisten?",
+  "cast": "cf45251b",
+  "character": "kerner",
+  "seconds": 2.02,
+  "slot": 3.085,
+  "speaker": "Kerner",
+  "text": "Was ist mit den Zivilisten?",
+  "wer": 0.0
+ },
  "5f0613c851db": {
   "asr": "»Komm nach oben, Jonas. Die Sonne geht auf.«",
   "cast": "f7dad8c0",
@@ -1171,6 +1221,16 @@
   "slot": 3.91,
   "speaker": "Lena Aksoy",
   "text": "Komm nach oben, Jonas. Die Sonne geht auf.",
+  "wer": 0.0
+ },
+ "5f8792bf3046": {
+  "asr": "genug. Zählen könnt ihr hinterher.",
+  "cast": "55a3695c",
+  "character": "weber",
+  "seconds": 3.12,
+  "slot": 3.47,
+  "speaker": "Hptm. Weber",
+  "text": "Genug. Zählen könnt ihr hinterher.",
   "wer": 0.0
  },
  "5fc96766c000": {
@@ -1343,6 +1403,16 @@
   "text": "Die sogenannten Loyalen sind Söldner einer fremden Macht. Meldet sie. Die Garde schützt euch.",
   "wer": 0.0
  },
+ "69ea41276bd1": {
+  "asr": "In deiner Lage steht auch Frühstück um 6.",
+  "cast": "f7dad8c0",
+  "character": "lena",
+  "seconds": 2.6,
+  "slot": 4.075,
+  "speaker": "Lena Aksoy",
+  "text": "In deiner Lage steht auch Frühstück um sechs.",
+  "wer": 0.0
+ },
  "69f13f1c1890": {
   "asr": "Brandt ist raus. Er lebt.",
   "cast": "3a089d6d",
@@ -1411,6 +1481,16 @@
   "slot": 3.0,
   "speaker": "Oberstlt. Brandt",
   "text": "Kerner? … Guter Schuss.",
+  "wer": 0.0
+ },
+ "6f5ca20111a8": {
+  "asr": "Frag ihn, wenn wir drin sind.",
+  "cast": "cf45251b",
+  "character": "kerner",
+  "seconds": 2.4,
+  "slot": 3.1950000000000003,
+  "speaker": "Kerner",
+  "text": "Frag ihn, wenn wir drin sind.",
   "wer": 0.0
  },
  "6f6bdd051966": {
@@ -2061,6 +2141,16 @@
   "speaker": "Lena Aksoy",
   "text": "Bleib in den Schatten, geh in die Hocke. Die Schalldämpferpistole ist leise, Gewehrfeuer hört das ganze Viertel. Von hinten kannst du sie mit [F] lautlos ausschalten."
  },
+ "9c999bae32b2": {
+  "asr": "Dann schießen wir besser als die.",
+  "cast": "f7dad8c0",
+  "character": "lena",
+  "seconds": 2.35,
+  "slot": 3.415,
+  "speaker": "Lena Aksoy",
+  "text": "Dann schießen wir besser als die.",
+  "wer": 0.0
+ },
  "9cb7e74ecb16": {
   "asr": "Die Gebirgsjäger vom Bataillon stehen zu uns. Sie haben einen Mörserzug hinter dem Grat. Ich halte den Funk zu ihnen.«",
   "cast": "f7dad8c0",
@@ -2129,6 +2219,16 @@
   "slot": 5.23,
   "speaker": "Lena Aksoy",
   "text": "Zu spät. Das ganze Land hört Weber zu – mit seiner eigenen Stimme.",
+  "wer": 0.0
+ },
+ "a115f3ab7a93": {
+  "asr": "Wenn das hier vorbei ist, schlafe ich eine Woche.",
+  "cast": "cf45251b",
+  "character": "kerner",
+  "seconds": 2.51,
+  "slot": 4.295,
+  "speaker": "Kerner",
+  "text": "Wenn das hier vorbei ist, schlafe ich eine Woche.",
   "wer": 0.0
  },
  "a1c66b752601": {
@@ -2757,6 +2857,16 @@
   "text": "Konvoi steht. Saubere Arbeit, Kerner.",
   "wer": 0.0
  },
+ "d0caa5757124": {
+  "asr": "»Jonas, wenn das hier vorbei ist, schuldest du mir einen Kaffee, einen richtigen.«",
+  "cast": "f7dad8c0",
+  "character": "lena",
+  "seconds": 4.64,
+  "slot": 6.0,
+  "speaker": "Lena Aksoy",
+  "text": "Jonas. Wenn das hier vorbei ist, schuldest du mir einen Kaffee. Einen richtigen.",
+  "wer": 0.0
+ },
  "d16994e487de": {
   "asr": "Ich wollte nie, dass diese Stadt brennt. Das war immer der Unterschied zwischen uns.",
   "cast": "55a3695c",
@@ -2963,6 +3073,16 @@
   "slot": 3.855,
   "speaker": "Lena Aksoy",
   "text": "Er hält auf den Frachter zu! Die Aurelia!",
+  "wer": 0.0
+ },
+ "d91ca90e2b40": {
+  "asr": "Wie viele sind da drüben?",
+  "cast": "cf45251b",
+  "character": "kerner",
+  "seconds": 1.88,
+  "slot": 2.975,
+  "speaker": "Kerner",
+  "text": "Wie viele sind da drüben?",
   "wer": 0.0
  },
  "d9474d84d17b": {

@@ -384,7 +384,9 @@ def asr_model():
         from transformers import WhisperForConditionalGeneration, WhisperProcessor
         name = "openai/whisper-large-v3-turbo"
         proc = WhisperProcessor.from_pretrained(name)
-        m = WhisperForConditionalGeneration.from_pretrained(name, torch_dtype=torch.float16).cuda().eval()
+        gpu = torch.cuda.is_available()   # ohne NVIDIA-Karte laeuft alles (langsamer) auf der CPU
+        m = WhisperForConditionalGeneration.from_pretrained(name, torch_dtype=torch.float16 if gpu else torch.float32)
+        m = (m.cuda() if gpu else m).eval()
         _asr = (proc, m)
     return _asr
 
@@ -393,7 +395,7 @@ def transcribe(x):
     import torch
     proc, m = asr_model()
     x16 = resample(x, SR, 16000).astype(np.float32)
-    f = proc(x16, sampling_rate=16000, return_tensors="pt").input_features.cuda().half()
+    f = proc(x16, sampling_rate=16000, return_tensors="pt").input_features.to(m.device, m.dtype)
     with torch.no_grad():
         ids = m.generate(f, language="de", task="transcribe")
     return proc.batch_decode(ids, skip_special_tokens=True)[0].strip()

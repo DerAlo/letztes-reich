@@ -14,6 +14,20 @@
   "source": "story_data.SCRIPTS"
  },
  {
+  "id": "d91ca90e2b40",
+  "speaker": "Kerner",
+  "character": "kerner",
+  "text": "Wie viele sind da drüben?",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "5f8792bf3046",
+  "speaker": "Hptm. Weber",
+  "character": "weber",
+  "text": "Genug. Zählen könnt ihr hinterher.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
   "id": "087d15bdac2c",
   "speaker": "Lena Aksoy",
   "character": "lena",
@@ -25,6 +39,20 @@
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Stellung genommen. Weiter durch den Wald – das Dorf dahinter ist besetzt.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "4dfa7282a04f",
+  "speaker": "Lena Aksoy",
+  "character": "lena",
+  "text": "Woher weiß er das? Unsere Drohne ist seit Mitternacht am Boden.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "6f5ca20111a8",
+  "speaker": "Kerner",
+  "character": "kerner",
+  "text": "Frag ihn, wenn wir drin sind.",
   "source": "story_data.SCRIPTS"
  },
  {
@@ -49,6 +77,20 @@
   "source": "story_data.SCRIPTS"
  },
  {
+  "id": "4736c1cfa8c5",
+  "speaker": "Kerner",
+  "character": "kerner",
+  "text": "Da brennt noch Licht in einem Keller. Hier wohnen Leute.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "9c999bae32b2",
+  "speaker": "Lena Aksoy",
+  "character": "lena",
+  "text": "Dann schießen wir besser als die.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
   "id": "b2a126bad0ce",
   "speaker": "Hptm. Weber",
   "character": "weber",
@@ -67,6 +109,27 @@
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Achte auf die Dächer. Die lieben ihre Scharfschützen.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "5e7626eab8df",
+  "speaker": "Kerner",
+  "character": "kerner",
+  "text": "Was ist mit den Zivilisten?",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "3666cd5dd2ee",
+  "speaker": "Hptm. Weber",
+  "character": "weber",
+  "text": "Evakuiert. So steht es in meiner Lage.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "69ea41276bd1",
+  "speaker": "Lena Aksoy",
+  "character": "lena",
+  "text": "In deiner Lage steht auch Frühstück um sechs.",
   "source": "story_data.SCRIPTS"
  },
  {
@@ -102,6 +165,27 @@
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Fast geschafft. Das Tor am Ende, dann gehört die Straße uns.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "d0caa5757124",
+  "speaker": "Lena Aksoy",
+  "character": "lena",
+  "text": "Jonas. Wenn das hier vorbei ist, schuldest du mir einen Kaffee. Einen richtigen.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "a115f3ab7a93",
+  "speaker": "Kerner",
+  "character": "kerner",
+  "text": "Wenn das hier vorbei ist, schlafe ich eine Woche.",
+  "source": "story_data.SCRIPTS"
+ },
+ {
+  "id": "2f18288db60b",
+  "speaker": "Lena Aksoy",
+  "character": "lena",
+  "text": "Dann trinke ich ihn allein. Auf deine Rechnung.",
   "source": "story_data.SCRIPTS"
  },
  {
@@ -357,151 +441,144 @@
   "source": "story_data.ENDING_2"
  },
  {
-  "id": "e9115aadc545",
-  "speaker": "Hptm. Weber",
-  "character": "weber",
-  "text": "Kerner. Sie geben nicht auf, was?",
-  "source": "game/cutscene/cutscene.gd:8"
- },
- {
   "id": "850cabd6e0b7",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Kerner, Aksoy – Absetzpunkt. Weiter runter kann ich nicht, da unten sieht man die eigene Hand nicht. Raus!",
-  "source": "game/levels/alpenpass.gd:1379"
+  "source": "game/levels/alpenpass.gd:1385"
  },
  {
   "id": "8393148cbc85",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Weber will heute Morgen über den Pass nach Österreich. Seine Leute halten den Kessel – und Falks Garde-Jäger in grauen Wintermänteln sind auch irgendwo da draußen.",
-  "source": "game/levels/alpenpass.gd:1380"
+  "source": "game/levels/alpenpass.gd:1386"
  },
  {
   "id": "9cb7e74ecb16",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Die Gebirgsjäger vom Bataillon stehen zu uns. Sie haben einen Mörserzug hinter dem Grat. Ich halte den Funk zu ihnen.",
-  "source": "game/levels/alpenpass.gd:1381"
+  "source": "game/levels/alpenpass.gd:1387"
  },
  {
   "id": "e3742d8384c6",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Ein Schützenpanzer rollt von der Bergstation hoch zur Brücke. Wenn der sich dort eingräbt, kommt keiner durch.",
-  "source": "game/levels/alpenpass.gd:1521"
+  "source": "game/levels/alpenpass.gd:1527"
  },
  {
   "id": "2deccbaf51b8",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Bewegung in der Rinne westlich von euch. Graue Mäntel – Falks Garde-Jäger. Die wollen zur Bergstation, vor euch.",
-  "source": "game/levels/alpenpass.gd:1642"
+  "source": "game/levels/alpenpass.gd:1648"
  },
  {
   "id": "a6aab70e1256",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Die Rinne ist zu. Von den Grauen kommt keiner mehr raus. Die Straße auch nicht – nehmt den Steig über den Grat.",
-  "source": "game/levels/alpenpass.gd:1697"
+  "source": "game/levels/alpenpass.gd:1704"
  },
  {
   "id": "a680411dff38",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Er begräbt seine eigenen Leute, nur um die Straße zu sperren...",
-  "source": "game/levels/alpenpass.gd:1701"
+  "source": "game/levels/alpenpass.gd:1708"
  },
  {
   "id": "e048e49a3dd9",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Die Straße ist zu. Nehmt den Steig über den Grat.",
-  "source": "game/levels/alpenpass.gd:1702"
+  "source": "game/levels/alpenpass.gd:1709"
  },
  {
   "id": "5fc96766c000",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Zu spät – und Falks Leute sind vor uns an der Station.",
-  "source": "game/levels/alpenpass.gd:1783"
+  "source": "game/levels/alpenpass.gd:1790"
  },
  {
   "id": "302b533f06b0",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Die Seilbahn läuft – Weber sitzt in der Kabine! Nicht darauf schießen, er muss lebend vor Gericht.",
-  "source": "game/levels/alpenpass.gd:1809"
+  "source": "game/levels/alpenpass.gd:1816"
  },
  {
   "id": "26500d5d8139",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Kerner. Hartnäckig wie immer. Grüßen Sie Falk von mir – falls er Sie vorher nicht erwischt.",
-  "source": "game/levels/alpenpass.gd:1810"
+  "source": "game/levels/alpenpass.gd:1817"
  },
  {
   "id": "028b3aa582ac",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Hier, im Steuerraum. Ein Fahrplan – Nachtzug Innsbruck–Wien, heute Abend, mit Webers Handschrift angestrichen.",
-  "source": "game/levels/alpenpass.gd:1823"
+  "source": "game/levels/alpenpass.gd:1830"
  },
  {
   "id": "05598e691de4",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Dann fahren wir mit.",
-  "source": "game/levels/alpenpass.gd:1824"
+  "source": "game/levels/alpenpass.gd:1831"
  },
  {
   "id": "eacbce9595a1",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Ich hole euch an der Talstation ab. Österreich weiß Bescheid – mehr oder weniger.",
-  "source": "game/levels/alpenpass.gd:1825"
+  "source": "game/levels/alpenpass.gd:1832"
  },
  {
   "id": "6137606b389a",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Der Mörserzug meldet: Munition alle. Sie schicken Nachschub hoch.",
-  "source": "game/levels/alpenpass.gd:1857"
+  "source": "game/levels/alpenpass.gd:1864"
  },
  {
   "id": "56202425b678",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Nachschub ist da. Vier Salven.",
-  "source": "game/levels/alpenpass.gd:1862"
+  "source": "game/levels/alpenpass.gd:1869"
  },
  {
   "id": "9549e4f025cd",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Feuer einstellen! Das ist die Kabine!",
-  "source": "game/levels/alpenpass.gd:1983"
+  "source": "game/levels/alpenpass.gd:1990"
  },
  {
   "id": "f8ff2c0e3289",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas! Nicht die Kabine!",
-  "source": "game/levels/alpenpass.gd:1985"
+  "source": "game/levels/alpenpass.gd:1992"
  },
  {
   "id": "c31b48018e66",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Abbruch! So nicht!",
-  "source": "game/levels/alpenpass.gd:1988"
+  "source": "game/levels/alpenpass.gd:1995"
  },
  {
   "id": "8f19c5c10f42",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Weg. Der Sturm hat ihn verschluckt.",
-  "source": "game/levels/alpenpass.gd:2316"
+  "source": "game/levels/alpenpass.gd:2326"
  },
  {
   "id": "638211bda786",
@@ -592,252 +669,252 @@
   "speaker": "Lautsprecher (Gen. von Riedhammer)",
   "character": "riedhammer",
   "text": "Ordnung. Stärke. Das letzte Reich beginnt heute Nacht.",
-  "source": "game/levels/berlin_level.gd:1205"
+  "source": "game/levels/berlin_level.gd:1209"
  },
  {
   "id": "63b9934ef41f",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Funkraum im Erdgeschoss des Sendezentrums. Ich bin schon drin – ich warte auf euch.",
-  "source": "game/levels/berlin_level.gd:1207"
+  "source": "game/levels/berlin_level.gd:1211"
  },
  {
   "id": "b7bb80fd6eef",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Kommt rein, Kerner. Nur du. Aksoy sichert den Eingang.",
-  "source": "game/levels/berlin_level.gd:1212"
+  "source": "game/levels/berlin_level.gd:1216"
  },
  {
   "id": "78bfa9f81edf",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Warum nur du? Und wie ist er vor uns da reingekommen? Jonas – pass auf.",
-  "source": "game/levels/berlin_level.gd:1213"
+  "source": "game/levels/berlin_level.gd:1217"
  },
  {
   "id": "163e7d57f2d2",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Tut mir leid, Kerner. Deutschland braucht Ordnung.",
-  "source": "game/levels/berlin_level.gd:1256"
+  "source": "game/levels/berlin_level.gd:1260"
  },
  {
   "id": "08a8ce802a43",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas… er war es die ganze Zeit.",
-  "source": "game/levels/berlin_level.gd:1261"
+  "source": "game/levels/berlin_level.gd:1265"
  },
  {
   "id": "966ce24a4bd9",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Hände auf den Kopf, General. Langsam.",
-  "source": "game/levels/bunker.gd:1371"
+  "source": "game/levels/bunker.gd:1392"
  },
  {
   "id": "c6e766b0f054",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Weber. Sie haben auf mich geschossen.",
-  "source": "game/levels/bunker.gd:1377"
+  "source": "game/levels/bunker.gd:1398"
  },
  {
   "id": "275a78eed55b",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Auf Ihre Weste. Ich wusste, dass Sie sie tragen.",
-  "source": "game/levels/bunker.gd:1378"
+  "source": "game/levels/bunker.gd:1399"
  },
  {
   "id": "b5c1b0f8a33b",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Die Protokolle im Funkturm. Die Spur durch die Kanalisation. Das waren Sie.",
-  "source": "game/levels/bunker.gd:1379"
+  "source": "game/levels/bunker.gd:1400"
  },
  {
   "id": "847efb6605ab",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Ich wollte, dass ihr sie findet. Allein wäre ich nie an ihn herangekommen.",
-  "source": "game/levels/bunker.gd:1380"
+  "source": "game/levels/bunker.gd:1401"
  },
  {
   "id": "57a8cbae5e18",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Das ist die Akte Nordlicht. Wer Riedhammer bezahlt hat, Konto für Konto. Damit fallen nicht nur Uniformen.",
-  "source": "game/levels/bunker.gd:1381"
+  "source": "game/levels/bunker.gd:1402"
  },
  {
   "id": "70af28ca1ad3",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas, er hat Leute verraten. Unsere Leute. Vergiss das nicht.",
-  "source": "game/levels/bunker.gd:1382"
+  "source": "game/levels/bunker.gd:1403"
  },
  {
   "id": "d19a2c35e81a",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Nehmen Sie mich fest, und ich sage vor Gericht aus. Lassen Sie mich gehen, und ich erledige den Rest auf meine Art.",
-  "source": "game/levels/bunker.gd:1383"
+  "source": "game/levels/bunker.gd:1404"
  },
  {
   "id": "dc246876f2fd",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Kerner, meine Leute sind im Lagezentrum. Die Garde legt die Waffen nieder.",
-  "source": "game/levels/bunker.gd:1401"
+  "source": "game/levels/bunker.gd:1422"
  },
  {
   "id": "a77e3c3fbab9",
   "speaker": "General von Riedhammer",
   "character": "riedhammer",
   "text": "Keinen Schritt weiter, Kerner. Ein Knopfdruck, und der Spreebogen fliegt in die Luft.",
-  "source": "game/levels/bunker.gd:1402"
+  "source": "game/levels/bunker.gd:1423"
  },
  {
   "id": "29a6787e3981",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Die Zündleitung ist tot, Herr General. Ich habe sie vor einer Stunde selbst gekappt.",
-  "source": "game/levels/bunker.gd:1407"
+  "source": "game/levels/bunker.gd:1428"
  },
  {
   "id": "4929ebb84c38",
   "speaker": "General von Riedhammer",
   "character": "riedhammer",
   "text": "Weber … Sie Verräter.",
-  "source": "game/levels/bunker.gd:1411"
+  "source": "game/levels/bunker.gd:1432"
  },
  {
   "id": "d16994e487de",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Ich wollte nie, dass diese Stadt brennt. Das war immer der Unterschied zwischen uns.",
-  "source": "game/levels/bunker.gd:1415"
+  "source": "game/levels/bunker.gd:1436"
  },
  {
   "id": "0e2abee3d574",
   "speaker": "General von Riedhammer",
   "character": "riedhammer",
   "text": "Dann ist es vorbei.",
-  "source": "game/levels/bunker.gd:1416"
+  "source": "game/levels/bunker.gd:1437"
  },
  {
   "id": "05f0b58aa4fb",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Sie sind festgenommen, Weber. Die Akte geht ans Gericht – und Sie auch.",
-  "source": "game/levels/bunker.gd:1491"
+  "source": "game/levels/bunker.gd:1512"
  },
  {
   "id": "a41a6d5aa3b1",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Wie Sie meinen. Passen Sie gut auf sie auf. Es gibt Leute, die dafür töten würden.",
-  "source": "game/levels/bunker.gd:1492"
+  "source": "game/levels/bunker.gd:1513"
  },
  {
   "id": "63dfb0377231",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Voss' Leute kommen runter. Es ist vorbei, Jonas.",
-  "source": "game/levels/bunker.gd:1493"
+  "source": "game/levels/bunker.gd:1514"
  },
  {
   "id": "acb131a7b583",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Gehen Sie, Weber. Bevor ich es mir anders überlege.",
-  "source": "game/levels/bunker.gd:1503"
+  "source": "game/levels/bunker.gd:1524"
  },
  {
   "id": "2ccd76450138",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Sie werden von mir hören, Kerner. Oder von denen, die auf der Liste stehen.",
-  "source": "game/levels/bunker.gd:1504"
+  "source": "game/levels/bunker.gd:1525"
  },
  {
   "id": "5d535cd311f2",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Du hast ihn laufen lassen? Jonas …",
-  "source": "game/levels/bunker.gd:1505"
+  "source": "game/levels/bunker.gd:1526"
  },
  {
   "id": "fac48262ac47",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Hoffentlich war es das Richtige.",
-  "source": "game/levels/bunker.gd:1506"
+  "source": "game/levels/bunker.gd:1527"
  },
  {
   "id": "5c94089f7468",
   "speaker": "General von Riedhammer",
   "character": "riedhammer",
   "text": "Vor Gericht, Kerner? Damit Leute wie Sie über mich urteilen?",
-  "source": "game/levels/bunker.gd:1539"
+  "source": "game/levels/bunker.gd:1560"
  },
  {
   "id": "43aa67b87dc5",
   "speaker": "General von Riedhammer",
   "character": "riedhammer",
   "text": "Nein. Ich bleibe auf meinem Posten.",
-  "source": "game/levels/bunker.gd:1541"
+  "source": "game/levels/bunker.gd:1562"
  },
  {
   "id": "6d9d893e9fcb",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Granate! Raus, raus!",
-  "source": "game/levels/bunker.gd:1571"
+  "source": "game/levels/bunker.gd:1592"
  },
  {
   "id": "c967de6ca875",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas, lauf!",
-  "source": "game/levels/bunker.gd:1581"
+  "source": "game/levels/bunker.gd:1602"
  },
  {
   "id": "b518f93a7c97",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas? Jonas, hörst du mich? Sag was!",
-  "source": "game/levels/bunker.gd:1600"
+  "source": "game/levels/bunker.gd:1621"
  },
  {
   "id": "fe2b5ed81dd0",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "… Ich bin da. Riedhammer ist tot. Der Kontrollraum ist weg.",
-  "source": "game/levels/bunker.gd:1601"
+  "source": "game/levels/bunker.gd:1622"
  },
  {
   "id": "5f0613c851db",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Komm nach oben, Jonas. Die Sonne geht auf.",
-  "source": "game/levels/bunker.gd:1602"
+  "source": "game/levels/bunker.gd:1623"
  },
  {
   "id": "555da2faf82f",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Eindringling in der Fernmeldestelle! Server löschen – sofort!",
-  "source": "game/levels/curfew.gd:1732"
+  "source": "game/levels/curfew.gd:1737"
  },
  {
   "id": "458da059acfd",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Sie haben gelöscht – aber der Nachtlauf spielt die Sicherung zurück. Noch ein Versuch, Jonas. Leiser.",
-  "source": "game/levels/curfew.gd:1752"
+  "source": "game/levels/curfew.gd:1757"
  },
  {
   "id": "b5a1d77fec42",
@@ -851,399 +928,392 @@
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas, das ist er. Der Funkturm. Von da oben spricht Riedhammer heute Nacht zu ganz Berlin.",
-  "source": "game/levels/funkturm.gd:381"
+  "source": "game/levels/funkturm.gd:383"
  },
  {
   "id": "12574ed082bc",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Dann reden wir ihm rein. Ich geh über die Messe, du hältst den Lkw an der Ostseite warm.",
-  "source": "game/levels/funkturm.gd:390"
+  "source": "game/levels/funkturm.gd:392"
  },
  {
   "id": "e4f00272dcc6",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Scheinwerfer auf der Plaza, Garde in Stellung, mindestens ein Gepanzerter. Bleib aus den Lichtkegeln.",
-  "source": "game/levels/funkturm.gd:391"
+  "source": "game/levels/funkturm.gd:393"
  },
  {
   "id": "6614dce728a9",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Aufzug ist tot. Ich nehm die Treppe.",
-  "source": "game/levels/funkturm.gd:401"
+  "source": "game/levels/funkturm.gd:403"
  },
  {
   "id": "f721c650cfad",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Ich hab den Garde-Kanal. Hör mal.",
-  "source": "game/levels/funkturm.gd:402"
+  "source": "game/levels/funkturm.gd:404"
  },
  {
   "id": "fcd3a6a23719",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Falk, Weber hier. Planquadrat Gustav-Sieben, Sammelpunkt der Loyalen an der Heerstraße. Zwei Kompanien, ab Mitternacht.",
-  "source": "game/levels/funkturm.gd:403"
+  "source": "game/levels/funkturm.gd:405"
  },
  {
   "id": "1be29ff580f3",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Notiert. Und Weber – Sie sind ein nützlicher Mann. Noch.",
-  "source": "game/levels/funkturm.gd:404"
+  "source": "game/levels/funkturm.gd:406"
  },
  {
   "id": "52d26032b034",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Das war Weber. Vor sechs Tagen ist er uns am Traunsee entwischt – und jetzt gibt er Falk Koordinaten?",
-  "source": "game/levels/funkturm.gd:405"
+  "source": "game/levels/funkturm.gd:407"
  },
  {
   "id": "25d5001fc222",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Falk hat Jäger auf ihn gehetzt. Jetzt reden sie miteinander. Später. Erst der Sender.",
-  "source": "game/levels/funkturm.gd:406"
- },
- {
-  "id": "6935dae93874",
-  "speaker": "General von Riedhammer",
-  "character": "riedhammer",
-  "text": "Die sogenannten Loyalen sind Söldner einer fremden Macht. Meldet sie. Die Garde schützt euch.",
-  "source": "game/levels/funkturm.gd:433"
+  "source": "game/levels/funkturm.gd:408"
  },
  {
   "id": "fdb7974f51ab",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Sendung ist tot.",
-  "source": "game/levels/funkturm.gd:487"
+  "source": "game/levels/funkturm.gd:493"
  },
  {
   "id": "5198f530f0ec",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Meine Leitung steht. Ich geh auf Sendung.",
-  "source": "game/levels/funkturm.gd:488"
+  "source": "game/levels/funkturm.gd:494"
  },
  {
   "id": "d5993c11c049",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Berlin, hier spricht Obergefreite Lena Aksoy. Die Ordnungsfront hat euch belogen. Bleibt in den Häusern, nicht aus Angst – sondern bis wir euch holen. Die Loyalen kommen.",
-  "source": "game/levels/funkturm.gd:489"
+  "source": "game/levels/funkturm.gd:495"
  },
  {
   "id": "51c06cae150a",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Kerner. Ich hab mir gedacht, dass Sie das sind. Schöne Aussicht da oben, nicht? Genießen Sie sie.",
-  "source": "game/levels/funkturm.gd:495"
+  "source": "game/levels/funkturm.gd:501"
  },
  {
   "id": "ec85210fb85f",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Alle Einheiten zum Funkturm. Riegelt den Fuß ab. Niemand kommt da runter.",
-  "source": "game/levels/funkturm.gd:554"
+  "source": "game/levels/funkturm.gd:560"
  },
  {
   "id": "c86002794c90",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Zu spät, Kerner.",
-  "source": "game/levels/funkturm.gd:569"
+  "source": "game/levels/funkturm.gd:575"
  },
  {
   "id": "18d8b54b54da",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Fahr. Und Lena – gute Sendung.",
-  "source": "game/levels/funkturm.gd:698"
+  "source": "game/levels/funkturm.gd:704"
  },
  {
   "id": "7766ade4937b",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Wächter auf Station. Zweieinhalbtausend Fuß, Linkskurve über Lindenau. Kerner, die Optik gehört Ihnen.",
-  "source": "game/levels/gunship_level.gd:303"
+  "source": "game/levels/gunship_level.gd:304"
  },
  {
   "id": "e64f87aa5f00",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Hier Lena. Wir liegen am Waldrand vor dem Südtor. Seht ihr die Blinker?",
-  "source": "game/levels/gunship_level.gd:304"
+  "source": "game/levels/gunship_level.gd:305"
  },
  {
   "id": "4124ea3323ab",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Sechs Blinker, Waldrand Süd. Ich hab euch.",
-  "source": "game/levels/gunship_level.gd:305"
+  "source": "game/levels/gunship_level.gd:306"
  },
  {
   "id": "7c5d05725815",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Eigene Verluste! Kerner, du hast uns getroffen!",
-  "source": "game/levels/gunship_level.gd:316"
+  "source": "game/levels/gunship_level.gd:317"
  },
  {
   "id": "0f5f23e03c8d",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Wir werden überrannt! Rückzug, sofort!",
-  "source": "game/levels/gunship_level.gd:318"
+  "source": "game/levels/gunship_level.gd:319"
  },
  {
   "id": "83be00dadf6d",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Triebwerk drei brennt, wir verlieren Höhe! Wir müssen abdrehen!",
-  "source": "game/levels/gunship_level.gd:320"
+  "source": "game/levels/gunship_level.gd:321"
  },
  {
   "id": "d45f59f05b9c",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Der Konvoi ist durch. Verdammt.",
-  "source": "game/levels/gunship_level.gd:322"
+  "source": "game/levels/gunship_level.gd:323"
  },
  {
   "id": "e78a64c1285f",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Der Jet ist in der Luft! Er dreht auf Leipzig!",
-  "source": "game/levels/gunship_level.gd:324"
+  "source": "game/levels/gunship_level.gd:325"
  },
  {
   "id": "2c4dd712b0b3",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Neu ansetzen. Wir fliegen die Kurve noch einmal.",
-  "source": "game/levels/gunship_level.gd:336"
+  "source": "game/levels/gunship_level.gd:337"
  },
  {
   "id": "8ebf4841b154",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Alles, was nicht blinkt, gehört Riedhammer. Räumen Sie den Zaun ab.",
-  "source": "game/levels/gunship_level.gd:365"
+  "source": "game/levels/gunship_level.gd:366"
  },
  {
   "id": "7648fe086c7e",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Leuchtspur links unten – Flak! Die schießen nach Gehör. Nehmen Sie sie raus.",
-  "source": "game/levels/gunship_level.gd:372"
+  "source": "game/levels/gunship_level.gd:373"
  },
  {
   "id": "a8536a8cb90f",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Wache Süd an Platz: Beschuss aus der Luft! Wir sehen nichts!",
-  "source": "game/levels/gunship_level.gd:373"
+  "source": "game/levels/gunship_level.gd:374"
  },
  {
   "id": "cf05213439dd",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Zaun ist frei. Wir fahren rein – haltet uns den Weg zum Hangar offen.",
-  "source": "game/levels/gunship_level.gd:377"
+  "source": "game/levels/gunship_level.gd:378"
  },
  {
   "id": "86e8f6c447f8",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Alarm, Alarm! Fahrzeug durchbricht das Südtor! Alle Kräfte zu den Hangars!",
-  "source": "game/levels/gunship_level.gd:395"
+  "source": "game/levels/gunship_level.gd:396"
  },
  {
   "id": "72a3bf0df97d",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Absitzen! Hangar zwei, los, los!",
-  "source": "game/levels/gunship_level.gd:402"
+  "source": "game/levels/gunship_level.gd:403"
  },
  {
   "id": "11f6e17265b0",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Schützenpanzer kommt aus dem Fahrzeugpark. Den knacken nur die Hundertfünfer.",
-  "source": "game/levels/gunship_level.gd:408"
+  "source": "game/levels/gunship_level.gd:409"
  },
  {
   "id": "27fc5164df4e",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Hangar gesichert. Wir gehen rüber zum Tower.",
-  "source": "game/levels/gunship_level.gd:411"
+  "source": "game/levels/gunship_level.gd:412"
  },
  {
   "id": "eb61c9de2173",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Tower ist unser. Und der Platzkommandant hat sich abgesetzt – Konvoi Richtung Nordtor!",
-  "source": "game/levels/gunship_level.gd:426"
+  "source": "game/levels/gunship_level.gd:427"
  },
  {
   "id": "a7b1551ebf4f",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Ich ziehe die Kurve nach Norden. Der Konvoi darf das Dorf nicht verlassen.",
-  "source": "game/levels/gunship_level.gd:450"
+  "source": "game/levels/gunship_level.gd:451"
  },
  {
   "id": "8484e862ebc3",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Konvoi auf der Straße nach Norden. Ich bleibe von den Häusern weg.",
-  "source": "game/levels/gunship_level.gd:463"
+  "source": "game/levels/gunship_level.gd:464"
  },
  {
   "id": "d059d7647e82",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Konvoi steht. Saubere Arbeit, Kerner.",
-  "source": "game/levels/gunship_level.gd:468"
+  "source": "game/levels/gunship_level.gd:469"
  },
  {
   "id": "6a7c97557e4e",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Moment – Feuerleitradar! Wir sind aufgeschaltet!",
-  "source": "game/levels/gunship_level.gd:485"
+  "source": "game/levels/gunship_level.gd:486"
  },
  {
   "id": "c45ba4fc99bc",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Das war knapp. Nehmen Sie die Stellungen und das Radar raus, sonst kommt die nächste.",
-  "source": "game/levels/gunship_level.gd:494"
+  "source": "game/levels/gunship_level.gd:495"
  },
  {
   "id": "c54f32031495",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Feuerleitung Lindenau: Ziel erfasst, Start!",
-  "source": "game/levels/gunship_level.gd:508"
+  "source": "game/levels/gunship_level.gd:509"
  },
  {
   "id": "f470c4bc510d",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Radar ausgefallen! Optisch nachführen, Start!",
-  "source": "game/levels/gunship_level.gd:511"
+  "source": "game/levels/gunship_level.gd:512"
  },
  {
   "id": "c64f56037369",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Luftraum sauber. Danke, Kerner.",
-  "source": "game/levels/gunship_level.gd:515"
+  "source": "game/levels/gunship_level.gd:516"
  },
  {
   "id": "eee99506767b",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Vom Tower sehen wir das Betankungsvorfeld. Vier Jets, voll bewaffnet – die sollen heute Nacht Leipzig angreifen.",
-  "source": "game/levels/gunship_level.gd:532"
+  "source": "game/levels/gunship_level.gd:533"
  },
  {
   "id": "c645ca2c9c62",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Ein Jet rollt! Er will zur Bahn!",
-  "source": "game/levels/gunship_level.gd:546"
+  "source": "game/levels/gunship_level.gd:547"
  },
  {
   "id": "ef15c4abd654",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Der darf nicht abheben. Vierzig Millimeter, aufs Fahrwerk!",
-  "source": "game/levels/gunship_level.gd:547"
+  "source": "game/levels/gunship_level.gd:548"
  },
  {
   "id": "06baea16bbd9",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Tanklager brennt … Lindenau, bitte kommen … Lindenau?",
-  "source": "game/levels/gunship_level.gd:561"
+  "source": "game/levels/gunship_level.gd:562"
  },
  {
   "id": "ed618aea978f",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jetzt der Sender. Wir fahren zum Funkbunker – Webers Protokolle gehen auf allen Frequenzen raus.",
-  "source": "game/levels/gunship_level.gd:571"
+  "source": "game/levels/gunship_level.gd:572"
  },
  {
   "id": "8877348dd309",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Kaserne Nord: LKW auf der Ringstraße! Sperre errichten, sofort!",
-  "source": "game/levels/gunship_level.gd:583"
+  "source": "game/levels/gunship_level.gd:584"
  },
  {
   "id": "269bff5c9529",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Wir sind drin. Einspeisung läuft. Haltet sie uns vom Leib!",
-  "source": "game/levels/gunship_level.gd:588"
+  "source": "game/levels/gunship_level.gd:589"
  },
  {
   "id": "6fb19925b0df",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Alle Einheiten zum Sendemast! Der Mast darf nicht fallen!",
-  "source": "game/levels/gunship_level.gd:606"
+  "source": "game/levels/gunship_level.gd:607"
  },
  {
   "id": "3d07e8ffd2f7",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Kampfpanzer aus dem Fahrzeugpark, Richtung Bunker. Hundertfünf bereithalten.",
-  "source": "game/levels/gunship_level.gd:618"
+  "source": "game/levels/gunship_level.gd:619"
  },
  {
   "id": "356d3a815b98",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Wir sind auf Sendung. Landesweit.",
-  "source": "game/levels/gunship_level.gd:631"
+  "source": "game/levels/gunship_level.gd:632"
  },
  {
   "id": "6f9aad3667f6",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "An alle Einheiten: Empfang auf allen Frequenzen sofort einstellen! Das ist Feindpropaganda!",
-  "source": "game/levels/gunship_level.gd:632"
+  "source": "game/levels/gunship_level.gd:633"
  },
  {
   "id": "a0de4c7cc351",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Zu spät. Das ganze Land hört Weber zu – mit seiner eigenen Stimme.",
-  "source": "game/levels/gunship_level.gd:633"
+  "source": "game/levels/gunship_level.gd:634"
  },
  {
   "id": "67409b88b954",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Wächter dreht ab. Kerner, Feuerleitung sichern. Gute Jagd.",
-  "source": "game/levels/gunship_level.gd:634"
+  "source": "game/levels/gunship_level.gd:635"
  },
  {
   "id": "959e854dabc0",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Feuer einstellen! Das sind wir!",
-  "source": "game/levels/gunship_level.gd:651"
+  "source": "game/levels/gunship_level.gd:652"
  },
  {
   "id": "3d46bd027401",
@@ -1453,133 +1523,133 @@
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Becken ist frei. Weiter zur Hubbrücke!",
-  "source": "game/levels/hafen.gd:1488"
+  "source": "game/levels/hafen.gd:1492"
  },
  {
   "id": "ffd5a372a101",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Weber gehört der Garde, Kerner. Drehen Sie um, solange Sie noch ein Boot haben.",
-  "source": "game/levels/hafen.gd:1544"
+  "source": "game/levels/hafen.gd:1548"
  },
  {
   "id": "1eec85ffe5b7",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Brücke ist frei. Festhalten!",
-  "source": "game/levels/hafen.gd:1557"
+  "source": "game/levels/hafen.gd:1561"
  },
  {
   "id": "97d2098fae7a",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Hubschrauber ist unten. Wo ist Weber?",
-  "source": "game/levels/hafen.gd:1627"
+  "source": "game/levels/hafen.gd:1631"
  },
  {
   "id": "d91aa1ed317a",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Er hält auf den Frachter zu! Die Aurelia!",
-  "source": "game/levels/hafen.gd:1698"
+  "source": "game/levels/hafen.gd:1702"
  },
  {
   "id": "35c839bd39e9",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Feuer einstellen, Kerner. An der Gangway stehen Matrosen, und Weber brauchen wir lebend.",
-  "source": "game/levels/hafen.gd:1699"
+  "source": "game/levels/hafen.gd:1703"
  },
  {
   "id": "465751bfc53a",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Er ist an der Gangway. Ich hab keinen Schuss, ohne ihn umzubringen.",
-  "source": "game/levels/hafen.gd:1704"
+  "source": "game/levels/hafen.gd:1708"
  },
  {
   "id": "9f54eab5a248",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Sagen Sie Voss, er soll mich in den Bergen suchen. Wenn er sich traut.",
-  "source": "game/levels/hafen.gd:1708"
+  "source": "game/levels/hafen.gd:1712"
  },
  {
   "id": "b63af11e2e58",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Die Aurelia hat Ausfahrt Richtung Süden angemeldet. Weiterreise über Land, in die Alpen.",
-  "source": "game/levels/hafen.gd:1709"
+  "source": "game/levels/hafen.gd:1713"
  },
  {
   "id": "c250a1089565",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Dann gehen wir nach Süden. Bis auf den Alpenpass, wenn es sein muss.",
-  "source": "game/levels/hafen.gd:1710"
+  "source": "game/levels/hafen.gd:1714"
  },
  {
   "id": "eac35b5a38bb",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Bis hier hab ich dich gebracht, Jonas. Der Schacht am Ende führt in den alten Sammler unter dem Reichstag – da unten ist es stockfinster.",
-  "source": "game/levels/kanalisation.gd:1285"
+  "source": "game/levels/kanalisation.gd:1317"
  },
  {
   "id": "042258cc1ab4",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Wer auch immer da unten war: Ich weiß, wohin der Schacht führt. Oben warte ich.",
-  "source": "game/levels/kanalisation.gd:1334"
+  "source": "game/levels/kanalisation.gd:1368"
  },
  {
   "id": "ddb6a99f7112",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Kerner, hier Voss. Der Versorgungsgang endet unter der Lobby. Meine Leute sind direkt hinter Ihnen.",
-  "source": "game/levels/kanzleramt.gd:1566"
+  "source": "game/levels/kanzleramt.gd:1587"
  },
  {
   "id": "b6a9d05b49e0",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Die Garde hat die Säulen verdrahtet. Weber hatte recht – Riedhammer sprengt lieber das Viertel, als aufzugeben.",
-  "source": "game/levels/kanzleramt.gd:1567"
+  "source": "game/levels/kanzleramt.gd:1588"
  },
  {
   "id": "928ef7e5da61",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Zwei mehr in Sicherheit. Hartmann ist oben im Saal unterm Dach. Das Treppenhaus ist dicht – Garde und Gepanzerte.",
-  "source": "game/levels/kanzleramt.gd:1592"
+  "source": "game/levels/kanzleramt.gd:1613"
  },
  {
   "id": "436dada786fe",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Kerner. Wir bringen Sie raus, Frau Präsidentin.",
-  "source": "game/levels/kanzleramt.gd:1612"
+  "source": "game/levels/kanzleramt.gd:1635"
  },
  {
   "id": "d61a945b9df6",
   "speaker": "Präsidentin Hartmann",
   "character": "hartmann",
   "text": "Riedhammer war eben noch hier – er will in den Bunker! Da, hinter dem Glas!",
-  "source": "game/levels/kanzleramt.gd:1613"
+  "source": "game/levels/kanzleramt.gd:1636"
  },
  {
   "id": "0f3095bc6c8d",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Zu spät, Kerner. Der General ist dort, wo Sie ihn nie erreichen. Und unter Ihren Füßen liegt genug Sprengstoff für den ganzen Spreebogen.",
-  "source": "game/levels/kanzleramt.gd:1676"
+  "source": "game/levels/kanzleramt.gd:1709"
  },
  {
   "id": "7ffdc5179c78",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Dann gehen wir von unten rein. Gute Arbeit, Kerner – heute Nacht holen wir uns den General.",
-  "source": "game/levels/kanzleramt.gd:1693"
+  "source": "game/levels/kanzleramt.gd:1726"
  },
  {
   "id": "6ff5fd938979",
@@ -1593,252 +1663,252 @@
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Wir sind drin. Weber reist als ‚Herr Brenner‘, Schlafwagen, Abteil neun. Sieben Wagen bis vorn.",
-  "source": "game/levels/nachtzug.gd:727"
+  "source": "game/levels/nachtzug.gd:745"
  },
  {
   "id": "3eebf4b5f293",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Und Falks Leute?",
-  "source": "game/levels/nachtzug.gd:728"
+  "source": "game/levels/nachtzug.gd:746"
  },
  {
   "id": "d45304284bd5",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Graue Mäntel, mindestens zwei pro Wagen. Und überall Reisende. Pass auf, wohin du schießt.",
-  "source": "game/levels/nachtzug.gd:729"
+  "source": "game/levels/nachtzug.gd:747"
  },
  {
   "id": "5a25c301449b",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Die Tür ist zerschossen, weg da!",
-  "source": "game/levels/nachtzug.gd:743"
+  "source": "game/levels/nachtzug.gd:761"
  },
  {
   "id": "979aea9f732a",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Zurück. Wir versuchen es noch mal, sauber diesmal.",
-  "source": "game/levels/nachtzug.gd:757"
+  "source": "game/levels/nachtzug.gd:775"
  },
  {
   "id": "9e7873fa94f5",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Graue Mäntel im Gang! Sie haben uns erkannt!",
-  "source": "game/levels/nachtzug.gd:808"
+  "source": "game/levels/nachtzug.gd:826"
  },
  {
   "id": "92094af29741",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Wagen eins ist frei. Weiter zum Speisewagen.",
-  "source": "game/levels/nachtzug.gd:814"
+  "source": "game/levels/nachtzug.gd:832"
  },
  {
   "id": "8696b03112b3",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Werte Fahrgäste, hier spricht Oberst Falk. Bleiben Sie in Ihren Abteilen. Es befinden sich zwei bewaffnete Terroristen im Zug.",
-  "source": "game/levels/nachtzug.gd:832"
+  "source": "game/levels/nachtzug.gd:853"
  },
  {
   "id": "e1f9367f7508",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Speisewagen. Die verschanzen sich hinter den Tischen.",
-  "source": "game/levels/nachtzug.gd:841"
+  "source": "game/levels/nachtzug.gd:862"
  },
  {
   "id": "6fd116ddeacf",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Speisewagen sauber. Der Gepäckwagen ist als Nächstes.",
-  "source": "game/levels/nachtzug.gd:846"
+  "source": "game/levels/nachtzug.gd:867"
  },
  {
   "id": "2369c469276f",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Gepäckwagen. Vorsicht, die haben einen Schweren dabei.",
-  "source": "game/levels/nachtzug.gd:873"
+  "source": "game/levels/nachtzug.gd:894"
  },
  {
   "id": "5ffd3aabbc83",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Mehr von denen, vorn auf dem nächsten Wagen!",
-  "source": "game/levels/nachtzug.gd:887"
+  "source": "game/levels/nachtzug.gd:908"
  },
  {
   "id": "877f107bba5d",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Hörst du das? Rotoren. Die Garde hat einen Hubschrauber.",
-  "source": "game/levels/nachtzug.gd:924"
+  "source": "game/levels/nachtzug.gd:945"
  },
  {
   "id": "2195da69f4e1",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Ich mach die Ladetür auf. Da hängt ein MG an der Halterung – nimm es!",
-  "source": "game/levels/nachtzug.gd:925"
+  "source": "game/levels/nachtzug.gd:946"
  },
  {
   "id": "5d686c68a965",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Kerner, Sie fahren nicht bis Wien. Das garantiere ich Ihnen.",
-  "source": "game/levels/nachtzug.gd:937"
+  "source": "game/levels/nachtzug.gd:958"
  },
  {
   "id": "76ee71d448e1",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Ich hab noch die Panzerfaust! Deckung!",
-  "source": "game/levels/nachtzug.gd:943"
+  "source": "game/levels/nachtzug.gd:964"
  },
  {
   "id": "6f6bdd051966",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Hubschrauber ist unten.",
-  "source": "game/levels/nachtzug.gd:952"
+  "source": "game/levels/nachtzug.gd:973"
  },
  {
   "id": "7246c72e6504",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Der Rumpf ist gepanzert! Halt auf die Kanzel oder den Rotorkopf!",
-  "source": "game/levels/nachtzug.gd:1176"
+  "source": "game/levels/nachtzug.gd:1197"
  },
  {
   "id": "0fd258065eed",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Er dreht ab – weiter, weiter!",
-  "source": "game/levels/nachtzug.gd:1192"
+  "source": "game/levels/nachtzug.gd:1213"
  },
  {
   "id": "6697d80a7c36",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Wagen vier und fünf sind Postwagen ohne Durchgang. Wir müssen übers Dach.",
-  "source": "game/levels/nachtzug.gd:1459"
+  "source": "game/levels/nachtzug.gd:1481"
  },
  {
   "id": "f681919af055",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Oben ist Fahrtwind ohne Ende. Und achte auf die Tunnel – wer steht, wird abgeräumt.",
-  "source": "game/levels/nachtzug.gd:1472"
+  "source": "game/levels/nachtzug.gd:1494"
  },
  {
   "id": "adc5bf858fd7",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Da vorn ist eine Dachluke. Rein in den Schlafwagen!",
-  "source": "game/levels/nachtzug.gd:1512"
+  "source": "game/levels/nachtzug.gd:1534"
  },
  {
   "id": "5d1960653827",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Tunnel voraus! Runter, sofort!",
-  "source": "game/levels/nachtzug.gd:1566"
+  "source": "game/levels/nachtzug.gd:1588"
  },
  {
   "id": "28c3c0ff8daa",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Das war knapp.",
-  "source": "game/levels/nachtzug.gd:1596"
+  "source": "game/levels/nachtzug.gd:1618"
  },
  {
   "id": "59e6ecbc0d98",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Schlafwagen. Hier liegen Leute in den Betten – kein einziger Fehlschuss!",
-  "source": "game/levels/nachtzug.gd:1613"
+  "source": "game/levels/nachtzug.gd:1635"
  },
  {
   "id": "7fb1f8f844eb",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Abteil neun ist leer! Er ist nach vorn, zur Lok!",
-  "source": "game/levels/nachtzug.gd:1628"
+  "source": "game/levels/nachtzug.gd:1650"
  },
  {
   "id": "acc1b18ad70d",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Verdammt. Wir rollen aus.",
-  "source": "game/levels/nachtzug.gd:1647"
+  "source": "game/levels/nachtzug.gd:1669"
  },
  {
   "id": "4a9ecdd548cf",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Moment. In seinem Abteil – ein Gepäckschein. Zustellung an ‚Villa Seeblick, Altmünster am Traunsee‘.",
-  "source": "game/levels/nachtzug.gd:1649"
+  "source": "game/levels/nachtzug.gd:1671"
  },
  {
   "id": "3aff30faae4b",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Traunsee. Dann holen wir ihn dort.",
-  "source": "game/levels/nachtzug.gd:1650"
+  "source": "game/levels/nachtzug.gd:1672"
  },
  {
   "id": "fc5b20e5f74c",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Kerner. Sie geben nicht auf, was? Ich auch nicht.",
-  "source": "game/levels/nachtzug.gd:1667"
+  "source": "game/levels/nachtzug.gd:1689"
  },
  {
   "id": "e66269196d40",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Grüßen Sie Voss. Und sagen Sie ihm, er soll nicht nach mir suchen.",
-  "source": "game/levels/nachtzug.gd:1671"
+  "source": "game/levels/nachtzug.gd:1693"
  },
  {
   "id": "d9083f4ef98a",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Er kuppelt ab! Der vordere Zugteil fährt weg!",
-  "source": "game/levels/nachtzug.gd:1676"
+  "source": "game/levels/nachtzug.gd:1698"
  },
  {
   "id": "4a95bf15524e",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Nicht auf die Reisenden! Noch einmal, und wir brechen ab!",
-  "source": "game/levels/nachtzug.gd:1693"
+  "source": "game/levels/nachtzug.gd:1715"
  },
  {
   "id": "7e9cac587f3e",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Ein Unbeteiligter ist getroffen. Abbruch!",
-  "source": "game/levels/nachtzug.gd:1696"
+  "source": "game/levels/nachtzug.gd:1718"
  },
  {
   "id": "fa5d94943345",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Nicht schießen! Wir brauchen ihn lebend!",
-  "source": "game/levels/nachtzug.gd:1702"
+  "source": "game/levels/nachtzug.gd:1724"
  },
  {
   "id": "1e7758303f60",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Kerner! Das war ich!",
-  "source": "game/levels/nachtzug.gd:1709"
+  "source": "game/levels/nachtzug.gd:1731"
  },
  {
   "id": "2b700f503696",
@@ -1873,210 +1943,210 @@
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Den nehmen wir. Messer.",
-  "source": "game/levels/overwatch.gd:549"
+  "source": "game/levels/overwatch.gd:559"
  },
  {
   "id": "7f5f183d2c7c",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Keine Zeit mehr. Den Rest übernehmen wir – der Konvoi ist da.",
-  "source": "game/levels/overwatch.gd:565"
+  "source": "game/levels/overwatch.gd:575"
  },
  {
   "id": "2ab3ad340c42",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Kerner! Das sind unsere Leute – hellblaue Binden! Noch einmal und wir brechen ab.",
-  "source": "game/levels/overwatch.gd:724"
+  "source": "game/levels/overwatch.gd:734"
  },
  {
   "id": "94ebf29884c1",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Feuer einstellen! Kerner, du hast einen von uns getroffen. Abbruch!",
-  "source": "game/levels/overwatch.gd:736"
+  "source": "game/levels/overwatch.gd:746"
  },
  {
   "id": "191d35c55dee",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Panzerglas, Jonas! Die Tür ist gepanzert – spar dir die Munition.",
-  "source": "game/levels/overwatch.gd:744"
+  "source": "game/levels/overwatch.gd:754"
  },
  {
   "id": "310eac0153f1",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Netter Versuch, Kerner.",
-  "source": "game/levels/overwatch.gd:745"
+  "source": "game/levels/overwatch.gd:755"
  },
  {
   "id": "14f15dc1ae6e",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Motoren. Der Konvoi kommt – drei Lkw und ein schwarzer Wagen.",
-  "source": "game/levels/overwatch.gd:756"
+  "source": "game/levels/overwatch.gd:766"
  },
  {
   "id": "18669888c112",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Kolonne Nord an Leitstelle: Passieren Werkstraße Hennigsdorf, keine Vorkommnisse.",
-  "source": "game/levels/overwatch.gd:759"
+  "source": "game/levels/overwatch.gd:769"
  },
  {
   "id": "60b28c53552b",
   "speaker": "Ordnungsfront-Funk",
   "character": "riedhammer",
   "text": "Kontakt! Kontakt Werkstraße! Hinterhalt von Norden!",
-  "source": "game/levels/overwatch.gd:851"
+  "source": "game/levels/overwatch.gd:861"
  },
  {
   "id": "4c8371013366",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Wir machen den Rest. Kerner, Augen nach oben!",
-  "source": "game/levels/overwatch.gd:951"
+  "source": "game/levels/overwatch.gd:961"
  },
  {
   "id": "f86ae8eff1d0",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Straße ist sauber! Ich hol Brandt aus dem Lkw.",
-  "source": "game/levels/overwatch.gd:957"
+  "source": "game/levels/overwatch.gd:967"
  },
  {
   "id": "af4cb2eb69bb",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Wenn es blitzt, leg dich hin (Z) – die Brüstung deckt dich nur liegend.",
-  "source": "game/levels/overwatch.gd:1103"
+  "source": "game/levels/overwatch.gd:1113"
  },
  {
   "id": "9238a42bb7c5",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Kühlturm, rund zweihundertfünfzig Meter. Wind frisch von rechts – halt höher und eine Kopfbreite rechts.",
-  "source": "game/levels/overwatch.gd:1104"
+  "source": "game/levels/overwatch.gd:1114"
  },
  {
   "id": "bd945c9876bd",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas, irgendwas blitzt da drüben… links, Richtung Kühlturm.",
-  "source": "game/levels/overwatch.gd:1147"
+  "source": "game/levels/overwatch.gd:1157"
  },
  {
   "id": "ce676388e3ad",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Der Wind hat gedreht, Jonas – jetzt von links. Schau auf den Dampf am Schornstein.",
-  "source": "game/levels/overwatch.gd:1235"
+  "source": "game/levels/overwatch.gd:1245"
  },
  {
   "id": "24ec10b39c26",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Bewegung am schwarzen Wagen. Hintere Tür, Jonas.",
-  "source": "game/levels/overwatch.gd:1243"
+  "source": "game/levels/overwatch.gd:1253"
  },
  {
   "id": "0488cebec1f2",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Kerner. Ich hätte wissen müssen, dass Voss dich schickt.",
-  "source": "game/levels/overwatch.gd:1270"
+  "source": "game/levels/overwatch.gd:1280"
  },
  {
   "id": "263ee84f07d3",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Du schießt auf Glas, Junge. Wie in Berlin – du siehst nur, was ich dich sehen lasse.",
-  "source": "game/levels/overwatch.gd:1273"
+  "source": "game/levels/overwatch.gd:1283"
  },
  {
   "id": "d6aaa09f5657",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Er wirft Rauch!",
-  "source": "game/levels/overwatch.gd:1276"
+  "source": "game/levels/overwatch.gd:1286"
  },
  {
   "id": "1615a684c195",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Lass ihn. Wir sind wegen Brandt hier.",
-  "source": "game/levels/overwatch.gd:1290"
+  "source": "game/levels/overwatch.gd:1300"
  },
  {
   "id": "69f13f1c1890",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Brandt ist raus. Er lebt.",
-  "source": "game/levels/overwatch.gd:1383"
+  "source": "game/levels/overwatch.gd:1393"
  },
  {
   "id": "6f358975e995",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Kerner? … Guter Schuss.",
-  "source": "game/levels/overwatch.gd:1384"
+  "source": "game/levels/overwatch.gd:1394"
  },
  {
   "id": "c1a7b0b56140",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Schnelle Eingreiftruppe aus Velten, fünf Minuten. Alle zum Transporter am Gleis!",
-  "source": "game/levels/overwatch.gd:1385"
+  "source": "game/levels/overwatch.gd:1395"
  },
  {
   "id": "92c6fb2aa031",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Eingreiftruppe im Werk! Vor dir, zwischen den Hallen – kämpf dich durch!",
-  "source": "game/levels/overwatch.gd:1410"
+  "source": "game/levels/overwatch.gd:1420"
  },
  {
   "id": "ca1d8e57765e",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Alle drin? Los, los!",
-  "source": "game/levels/overwatch.gd:1434"
+  "source": "game/levels/overwatch.gd:1444"
  },
  {
   "id": "04a412f313a5",
   "speaker": "Hauptmann Weber",
   "character": "weber",
   "text": "Güterbahnhof Pskow. Da hinten steht ihr Munitionszug. Der fährt heute nirgendwo mehr hin.",
-  "source": "game/levels/rail_yard.gd:643"
+  "source": "game/levels/rail_yard.gd:645"
  },
  {
   "id": "80affc6e58c1",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Stellwerk rechts, obere Etage. Da oben sitzt einer.",
-  "source": "game/levels/rail_yard.gd:645"
+  "source": "game/levels/rail_yard.gd:647"
  },
  {
   "id": "6b224beba7bd",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Kanal zwei, nur wir, Jonas. Weber funkt seit Tagen verschlüsselt mit Berlin. Nachts.",
-  "source": "game/levels/rail_yard.gd:648"
+  "source": "game/levels/rail_yard.gd:650"
  },
  {
   "id": "a4a4ff89dc9f",
   "speaker": "Hauptmann Weber",
   "character": "weber",
   "text": "Funkdisziplin, Aksoy. Augen nach vorn.",
-  "source": "game/levels/rail_yard.gd:649"
+  "source": "game/levels/rail_yard.gd:651"
  },
  {
   "id": "9d5edd88ca2a",
   "speaker": "Hauptmann Weber",
   "character": "weber",
   "text": "Kesselwagen mit roter Binde – Treibladungen. Ein Treffer und der ganze Zug geht hoch.",
-  "source": "game/levels/rail_yard.gd:654"
+  "source": "game/levels/rail_yard.gd:656"
  },
  {
   "id": "02ebd99c07bd",
@@ -2118,279 +2188,279 @@
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Die Sonne geht auf ... und die Bruecke steht. Gute Arbeit, Kerner.",
-  "source": "game/levels/river_crossing.gd:902"
+  "source": "game/levels/river_crossing.gd:904"
  },
  {
   "id": "aa0b2498ba3c",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Mein Trupp nimmt das Haus. Feuer halten!",
-  "source": "game/levels/spreebogen.gd:751"
+  "source": "game/levels/spreebogen.gd:754"
  },
  {
   "id": "6393999acb07",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Rabe an alle: Abmarsch. Voss fährt, Kerner sitzt am Turm. Ziel Moltkebrücke.",
-  "source": "game/levels/spreebogen.gd:892"
+  "source": "game/levels/spreebogen.gd:897"
  },
  {
   "id": "d1ea50a9d855",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Weber ist uns entwischt. Dann eben Riedhammer zuerst.",
-  "source": "game/levels/spreebogen.gd:893"
+  "source": "game/levels/spreebogen.gd:898"
  },
  {
   "id": "93ea88631dde",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Kanone gegen Fenster und Fahrzeuge, Koax gegen Infanterie. Nebel nur, wenn eine Panzerfaust kommt.",
-  "source": "game/levels/spreebogen.gd:894"
+  "source": "game/levels/spreebogen.gd:899"
  },
  {
   "id": "c3ce0a69f17c",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Wir brennen! Zurücksetzen, sofort!",
-  "source": "game/levels/spreebogen.gd:903"
+  "source": "game/levels/spreebogen.gd:908"
  },
  {
   "id": "b68056d4266a",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Noch einmal. Gleiche Straße, gleiche Fenster.",
-  "source": "game/levels/spreebogen.gd:914"
- },
- {
-  "id": "d4580df0905b",
-  "speaker": "Konrad Voss",
-  "character": "voss",
-  "text": "Sperre ist weg. Ich fahre durch.",
-  "source": "game/levels/spreebogen.gd:974"
+  "source": "game/levels/spreebogen.gd:919"
  },
  {
   "id": "c1459a4da468",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Zwei Wochen nach der Ausstrahlung hält die Garde noch immer den Spreebogen. Wir sind die Spitze, hinter uns kommen drei Bataillone.",
-  "source": "game/levels/spreebogen.gd:975"
+  "source": "game/levels/spreebogen.gd:1001"
  },
  {
   "id": "f666cf4cf5cc",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Kerner. Wir hatten noch nicht das Vergnügen. Nicht direkt.",
-  "source": "game/levels/spreebogen.gd:1007"
+  "source": "game/levels/spreebogen.gd:1034"
  },
  {
   "id": "22f086a8e890",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Ich beobachte Sie seit der Ausstrahlung. Rostock, die Alpen, der Traunsee. Beeindruckend, für einen Unteroffizier.",
-  "source": "game/levels/spreebogen.gd:1008"
+  "source": "game/levels/spreebogen.gd:1035"
  },
  {
   "id": "37990dcd36dc",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Oberst Falk. Garde. Merken Sie sich den Namen.",
-  "source": "game/levels/spreebogen.gd:1009"
+  "source": "game/levels/spreebogen.gd:1036"
  },
  {
   "id": "691cb8228f3e",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Kaum seid ihr vom Traunsee zurück, schon fahr ich euch wieder durch Berlin.",
-  "source": "game/levels/spreebogen.gd:1060"
+  "source": "game/levels/spreebogen.gd:1087"
  },
  {
   "id": "315707d16a11",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Moltkebrücke voraus. Sieht leer aus. Zu leer.",
-  "source": "game/levels/spreebogen.gd:1111"
+  "source": "game/levels/spreebogen.gd:1138"
  },
  {
   "id": "c44bef50c279",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Treffer im Motorraum! Wir brennen! Alle raus!",
-  "source": "game/levels/spreebogen.gd:1130"
+  "source": "game/levels/spreebogen.gd:1157"
  },
  {
   "id": "e8bf86a6fbdc",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Kerner! Kerner, melde dich!",
-  "source": "game/levels/spreebogen.gd:1139"
+  "source": "game/levels/spreebogen.gd:1166"
  },
  {
   "id": "04bf222a7b2d",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Ich lebe. Der Rabe nicht.",
-  "source": "game/levels/spreebogen.gd:1140"
+  "source": "game/levels/spreebogen.gd:1167"
  },
  {
   "id": "80338f3d0e9f",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Aussteigen, Kerner. So ist es ehrlicher.",
-  "source": "game/levels/spreebogen.gd:1141"
+  "source": "game/levels/spreebogen.gd:1168"
  },
  {
   "id": "89fa7b97252f",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Panzer am anderen Ufer. Runter vom Präsentierteller, in die Deckung auf der Brücke!",
-  "source": "game/levels/spreebogen.gd:1142"
+  "source": "game/levels/spreebogen.gd:1169"
  },
  {
   "id": "b214e9484bd0",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Wir sind bei dir! Alles auf den Koloss!",
-  "source": "game/levels/spreebogen.gd:1242"
+  "source": "game/levels/spreebogen.gd:1270"
  },
  {
   "id": "f1dd9ace6de8",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Brücke gehalten. Die Bataillone rücken nach. Kerner, wir stehen am Spreebogen.",
-  "source": "game/levels/spreebogen.gd:1256"
+  "source": "game/levels/spreebogen.gd:1288"
  },
  {
   "id": "8b46e0f1f3b5",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Ein Brückenkopf. Wie rührend. Wir sehen uns, Kerner.",
-  "source": "game/levels/spreebogen.gd:1257"
+  "source": "game/levels/spreebogen.gd:1289"
  },
  {
   "id": "8fe24ea137b5",
   "speaker": "Konrad Voss",
   "character": "voss",
   "text": "Der Rabe hat uns bis hierher gebracht. Den Rest holen wir uns zu Fuß.",
-  "source": "game/levels/spreebogen.gd:1258"
+  "source": "game/levels/spreebogen.gd:1290"
  },
  {
   "id": "90a02d770f3f",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Jonas, Fahrzeuge auf der Bundesstraße. Graue Mäntel. Das sind Falks Jäger.",
-  "source": "game/levels/villa.gd:844"
+  "source": "game/levels/villa.gd:852"
  },
  {
   "id": "137ed4634069",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Fragen Sie sich lieber, wie die so schnell hier sein können.",
-  "source": "game/levels/villa.gd:845"
+  "source": "game/levels/villa.gd:853"
  },
  {
   "id": "fc1c8fa015d7",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Riedhammer vertraut seinen Leitungen. Das war immer sein Fehler.",
-  "source": "game/levels/villa.gd:846"
+  "source": "game/levels/villa.gd:854"
  },
  {
   "id": "244c606da61a",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Hier. Die Hälfte der Akte Nordlicht. Konten, Strohmänner, das Konsortium. Die andere Hälfte ist meine Lebensversicherung.",
-  "source": "game/levels/villa.gd:847"
+  "source": "game/levels/villa.gd:856"
  },
  {
   "id": "da65f89e6a23",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Wir sehen uns in Berlin, Kerner.",
-  "source": "game/levels/villa.gd:848"
+  "source": "game/levels/villa.gd:857"
  },
  {
   "id": "3e6d4250949d",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Weber.",
-  "source": "game/levels/villa.gd:933"
+  "source": "game/levels/villa.gd:956"
  },
  {
   "id": "13cb1a063aa4",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Kerner. Pünktlich wie immer. Setzen Sie sich – wir haben weniger Zeit, als Sie glauben.",
-  "source": "game/levels/villa.gd:934"
+  "source": "game/levels/villa.gd:957"
  },
  {
   "id": "100e0e3a4805",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Die Akte. Jetzt.",
-  "source": "game/levels/villa.gd:938"
+  "source": "game/levels/villa.gd:961"
  },
  {
   "id": "91967fcf2959",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Riedhammer … lieber jagt er das Regierungsviertel in die Luft, als vor Gericht zu stehen.",
-  "source": "game/levels/villa.gd:942"
+  "source": "game/levels/villa.gd:965"
  },
  {
   "id": "65f2fe9b84b9",
   "speaker": "Hptm. Weber",
   "character": "weber",
   "text": "Nur ich komme noch an ihn ran.",
-  "source": "game/levels/villa.gd:943"
+  "source": "game/levels/villa.gd:966"
  },
  {
   "id": "a2a3f9fa3686",
   "speaker": "Oberst Falk",
   "character": "falk",
   "text": "Zugriff. Weber gehört mir. Den Mann in der Bibliothek lasst ihr leben – den will ich mir selbst ansehen.",
-  "source": "game/levels/villa.gd:1077"
+  "source": "game/levels/villa.gd:1129"
  },
  {
   "id": "38ec7712da0d",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Sie ziehen sich zurück – Jonas, der Steg! Weber will zum Wasserflugzeug!",
-  "source": "game/levels/villa.gd:1138"
+  "source": "game/levels/villa.gd:1194"
  },
  {
   "id": "9f4b0bb358f3",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Ich hab ihn im Visier.",
-  "source": "game/levels/villa.gd:1194"
+  "source": "game/levels/villa.gd:1250"
  },
  {
   "id": "988d283e92aa",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Lass ihn, Jonas. Wir brauchen ihn lebend.",
-  "source": "game/levels/villa.gd:1195"
+  "source": "game/levels/villa.gd:1251"
  },
  {
   "id": "aaf15feaa25c",
   "speaker": "Oberstlt. Brandt",
   "character": "brandt",
   "text": "Wasserflugzeug startet nach Nordosten. Kurs … Berlin. Ich bleib dran, solange der Sprit reicht.",
-  "source": "game/levels/villa.gd:1196"
+  "source": "game/levels/villa.gd:1252"
  },
  {
   "id": "a594bf89eb35",
   "speaker": "Kerner",
   "character": "kerner",
   "text": "Er hat uns die halbe Akte dagelassen.",
-  "source": "game/levels/villa.gd:1197"
+  "source": "game/levels/villa.gd:1253"
  },
  {
   "id": "ebf6a82efecb",
   "speaker": "Lena Aksoy",
   "character": "lena",
   "text": "Und die andere Hälfte fliegt nach Berlin.",
-  "source": "game/levels/villa.gd:1198"
+  "source": "game/levels/villa.gd:1254"
+ },
+ {
+  "id": "e9115aadc545",
+  "speaker": "Hptm. Weber",
+  "character": "weber",
+  "text": "Kerner. Sie geben nicht auf, was?",
+  "source": "game/cutscene/cutscene.gd:8"
  }
 ]
