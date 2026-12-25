@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letztes Reich</title>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+	html, body { margin: 0; height: 100%; background: #0b0d10; color: #d8d4cb; font: 16px/1.5 system-ui, sans-serif; overflow: hidden; }
+	canvas { display: block; outline: none; }
+	#overlay { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; box-sizing: border-box; text-align: center; background: #0b0d10; z-index: 2; overflow: auto; }
+	h1 { margin: 0; font-size: clamp(34px, 7vw, 68px); letter-spacing: .28em; font-weight: 800; }
+	p { margin: 0; max-width: 560px; color: #9a968d; }
+	button { font: inherit; font-weight: 700; letter-spacing: .12em; padding: 14px 38px; background: #d99a2b; color: #111; border: 0; cursor: pointer; }
+	button:disabled { opacity: .45; cursor: default; }
+	progress { width: min(420px, 80vw); height: 8px; accent-color: #d99a2b; }
+	table { border-collapse: collapse; font-size: 14px; color: #9a968d; }
+	td { padding: 1px 12px; text-align: left; } td:first-child { text-align: right; color: #d8d4cb; }
+</style>
+</head>
+<body>
+<canvas id="canvas">Dein Browser unterstützt kein Canvas.</canvas>
+<div id="overlay">
+	<h1>LETZTES REICH</h1>
+	<p id="status">Singleplayer-Shooter. Fiktive Geschichte, Europa 2030. Am besten am PC mit Maus und Tastatur, in Chrome, Edge oder Firefox.</p>
+	<button id="start">SPIELEN</button>
+	<progress id="bar" max="1" value="0" hidden></progress>
+	<table>
+		<tr><td>WASD · Maus</td><td>Bewegen, umsehen</td></tr>
+		<tr><td>Linke · rechte Taste</td><td>Schießen, zielen</td></tr>
+		<tr><td>Shift · Leertaste</td><td>Sprinten, springen</td></tr>
+		<tr><td>C · Z</td><td>Ducken, hinlegen</td></tr>
+		<tr><td>R · G · E</td><td>Nachladen, Granate, benutzen</td></tr>
+		<tr><td>Esc</td><td>Pause</td></tr>
+	</table>
+</div>
+<script src="index.js"></script>
+<script>
+// Das Spielpaket liegt gzip-komprimiert in Teilen vor (GitHub Pages erlaubt hoechstens 100 MB je Datei).
+// fetch() fuer die .pck wird auf einen Datenstrom ueber alle Teile umgeleitet.
+const nativeFetch = window.fetch.bind(window);
+window.fetch = async (input, init) => {
+	const url = typeof input === 'string' ? input : input.url;
+	if (!url.endsWith('.pck')) return nativeFetch(input, init);
+	const res = await nativeFetch('pck.json', { cache: 'no-cache' });
+	if (!res.ok) return nativeFetch(input, init);
+	const manifest = await res.json();
+	let index = 0, reader = null;
+	const stream = new ReadableStream({
+		async pull(controller) {
+			for (;;) {
+				if (!reader) {
+					if (index >= manifest.parts.length) { controller.close(); return; }
+					const part = await nativeFetch(manifest.parts[index++]);
+					if (!part.ok) throw new Error('Download fehlgeschlagen (' + part.status + ')');
+					reader = part.body.pipeThrough(new DecompressionStream('gzip')).getReader();
+				}
+				const { done, value } = await reader.read();
+				if (done) { reader = null; continue; }
+				controller.enqueue(value);
+				return;
+			}
+		},
+	});
+	return new Response(stream, { headers: { 'Content-Type': 'application/octet-stream', 'Content-Length': String(manifest.size) } });
+};
+
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":472392288,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+// ?level=baltic_night springt direkt in eine Mission (auch zum Testen)
+const params = new URLSearchParams(location.search);
+const userArgs = ['level', 'gfx-preset', 'no-briefing', 'intro'].filter((k) => params.has(k) && /^[a-z_]*$/.test(params.get(k)))
+	.map((k) => '--' + k + (params.get(k) ? '=' + params.get(k) : ''));
+if (userArgs.length) config.args = [...(config.args || []), '--', ...userArgs];
+const engine = new Engine(config);
+const $ = (id) => document.getElementById(id);
+const fail = (msg) => { $('status').textContent = msg; $('bar').hidden = true; };
+const missing = Engine.getMissingFeatures({ threads: false });
+if (matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches) {
+	$('status').textContent = 'Auf Handy und Tablet ist das Spiel noch nicht spielbar: Es braucht Maus und Tastatur.';
+}
+if (missing.length || typeof DecompressionStream === 'undefined') {
+	$('start').disabled = true;
+	fail('Dieser Browser kann das Spiel nicht starten: ' + (missing.join(', ') || 'DecompressionStream fehlt'));
+}
+$('start').addEventListener('click', () => {
+	$('start').disabled = true;
+	$('bar').hidden = false;
+	$('status').textContent = 'Lade Spieldaten …';
+	engine.startGame({
+		onProgress: (cur, total) => { if (total > 0) { $('bar').value = cur / total; $('status').textContent = 'Lade Spieldaten … ' + Math.round(cur / total * 100) + ' %'; } },
+	}).then(() => { $('overlay').remove(); $('canvas').focus(); })
+		.catch((err) => { console.error(err); fail('Start fehlgeschlagen: ' + err.message); });
+});
+// Strg+W und versehentliches Schliessen abfangen
+window.addEventListener('beforeunload', (e) => { if (!$('overlay')) { e.preventDefault(); e.returnValue = ''; } });
+$('canvas').addEventListener('contextmenu', (e) => e.preventDefault());
+</script>
+</body>
+</html>
+
