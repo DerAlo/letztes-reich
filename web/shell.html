@@ -68,13 +68,16 @@ window.fetch = async (input, init) => {
 const config = $GODOT_CONFIG;
 // ?level=baltic_night springt direkt in eine Mission (auch zum Testen)
 const params = new URLSearchParams(location.search);
-const userArgs = ['level', 'gfx-preset', 'no-briefing'].filter((k) => params.has(k) && /^[a-z_]*$/.test(params.get(k)))
+const userArgs = ['level', 'gfx-preset', 'no-briefing', 'intro'].filter((k) => params.has(k) && /^[a-z_]*$/.test(params.get(k)))
 	.map((k) => '--' + k + (params.get(k) ? '=' + params.get(k) : ''));
 if (userArgs.length) config.args = [...(config.args || []), '--', ...userArgs];
 const engine = new Engine(config);
 const $ = (id) => document.getElementById(id);
 const fail = (msg) => { $('status').textContent = msg; $('bar').hidden = true; };
 const missing = Engine.getMissingFeatures({ threads: false });
+if (matchMedia('(pointer: coarse)').matches && !matchMedia('(any-pointer: fine)').matches) {
+	$('status').textContent = 'Auf Handy und Tablet ist das Spiel noch nicht spielbar: Es braucht Maus und Tastatur.';
+}
 if (missing.length || typeof DecompressionStream === 'undefined') {
 	$('start').disabled = true;
 	fail('Dieser Browser kann das Spiel nicht starten: ' + (missing.join(', ') || 'DecompressionStream fehlt'));

@@ -128,6 +128,9 @@ func _play_intro() -> void:
 		intro.free()
 		return
 	add_child(intro)
+	# Die Schwarzblende (Ebene 90) liegt ueber den Intro-Ebenen (81-83) und ist nach dem Hauptmenue
+	# noch deckend: ohne das Zuruecksetzen laeuft das komplette Intro unsichtbar hinter Schwarz.
+	_black.color.a = 0.0
 	print("[main] Intro laeuft")
 	await intro.finished
 	if is_instance_valid(intro):
